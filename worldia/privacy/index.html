@@ -1,49 +1,103 @@
 <!doctype html>
-<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#062753">
-<title>Worldia Gizlilik Politikası · SoftwareLuna</title><meta name="description" content="Yayıncı: SoftwareLuna · Son güncelleme: 27 Kasım 2026"><link rel="canonical" href="https://softwareluna.github.io/worldia/privacy/"><link rel="icon" type="image/png" href="../assets/worldia.png?v=17"><link rel="stylesheet" href="../assets/guide.css"><link rel="stylesheet" href="../assets/worldia.css?v=17"></head>
-<body class="worldia-site"><a class="skip" href="#icerik">İçeriğe geç</a><header class="mast"><div class="wrap"><a class="brand" href="../"><img src="../assets/worldia.png?v=17" width="37" height="37" alt="">Worldia</a><nav aria-label="Ana menü"><a href="../support/">Destek</a><a href="../privacy/" aria-current="page">Gizlilik</a><a href="../delete-account/">Hesap silme</a></nav></div></header>
-<main id="icerik"><header class="pagehead"><div class="wrap"><a class="crumb" href="../">← Worldia</a><p class="eyebrow">02 / GİZLİLİK</p><h1>Worldia Gizlilik Politikası</h1><p class="intro">Yayıncı: SoftwareLuna · Son güncelleme: 27 Kasım 2026</p></div></header><div class="wrap layout"><article class="copy" aria-label="Worldia Gizlilik Politikası"><section aria-labelledby="cihaz">
-  <h2 id="cihaz">Tek kişilik oyun ve cihazınızdaki kayıtlar</h2>
-  <p>Worldia’yı hesap açmadan, çevrimdışı oynayabilirsiniz. Gezgin adınız, seçtiğiniz avatar, bölüm ilerlemeniz, pasaport damgalarınız, yıldızlarınız, günlük seriniz, tek kişilik başarımlarınız, alınmış ödülleriniz, bilet ve joker bakiyeleriniz cihazınızda saklanır. Çevrimiçi hesap açmak, tek kişilik ilerlemenizi başka bir cihaza taşımaz.</p>
-  <p>Haritalar, bayraklar ve portreler oyunla birlikte gelir. Worldia bunları göstermek veya arkadaş bulmak için konumunuza, rehberinize, kameranıza, fotoğraflarınıza ya da mikrofonunuza erişim istemez.</p>
-</section>
-
-<section aria-labelledby="arkadaslar">
-  <h2 id="arkadaslar">Arkadaş hesabı ve düellolar</h2>
-  <p>Arkadaşlar ve düellolar için isteğe bağlı bir çevrimiçi hesap oluşturabilirsiniz. E-postasız hesapta Firebase Authentication bir kullanıcı kimliği oluşturur. Sonradan e-posta ve şifre bağlarsanız giriş ve şifre sıfırlama işlemlerini Firebase Authentication yürütür. E-posta adresiniz diğer oyunculara gösterilmez.</p>
-  <p>Arkadaşlık ve maç özelliklerini sağlamak için gezgin adınız, benzersiz kullanıcı adınız, seçtiğiniz hazır avatar, istek ve davetler, arkadaşlıklar, düello zamanları, verdiğiniz cevaplar, puanlar ve istatistikler Firebase’de işlenir. Düello başarımları için toplam maç ve galibiyet sayıları ile mevcut ve en uzun galibiyet serisi de çevrimiçi hesapla ilişkilendirilir. Kullanıcı adınızı bilen bir oyuncu size istek gönderebilir. Profil bilgileriniz ilgili istek ve arkadaş listelerinde görünür; maçınızın sonucu ve karşılıklı istatistikler o düellonun taraflarıyla paylaşılır.</p>
-  <p>Son görüntülenen çevrimiçi bilgiler, düello başarım ilerlemesinin yerel kopyası ve henüz gönderilmemiş cevaplar cihazda da tutulabilir. Herkese aynı oyun kurallarını uygulamak ve yinelenen bir isteğin iki kez bilet düşmesine yol açmasını önlemek için kota ve işlem kayıtları kullanılır.</p>
-</section>
-
-<section aria-labelledby="biletler">
-  <h2 id="biletler">Bilet satın aldığınızda</h2>
-  <p>Bilet paketi almak isteğe bağlıdır. Ödemeyi iPhone’da Apple App Store, Android’de Google Play işler. Kart bilgileriniz uygulama mağazasında kalır. Satın alma başlatıldığında Worldia mevcut Firebase hesabınızı kullanır veya e-postasız bir hesap oluşturur. Firebase kullanıcı kimliğiniz ile cihazınızdaki bilet cüzdanının kimliğinden üretilen bir kod mağazaya iletilir. Bu kod, biletleri doğru cüzdana teslim etmemizi sağlar.</p>
-  <p>Mağaza ödemeyi onayladığında Worldia, Apple’ın imzalı işlem belgesini veya Google Play’in satın alma kodunu Firebase üzerinden doğrular. Aynı ödemeye iki kez bilet verilmesini önlemek için Cloud Firestore’da her teslimatın kaydı tutulur. Kayıtta işlem kimliğinden türetilen bir özet, hesap ve cüzdanı eşleştiren kod, mağaza, satın alınan paket, bilet sayısı, onay zamanı ve işlemin test veya gerçek ödeme olduğu bilgisi bulunur. Bilet bakiyeniz cihazınızdaki cüzdanda tutulur.</p>
-</section>
-
-<section aria-labelledby="firebase">
-  <h2 id="firebase">Hizmet sağlayıcılar ve güvenlik</h2>
-  <p>SoftwareLuna, çevrimiçi hesap ve oyun hizmetleri için Google’ın Firebase Authentication, Cloud Functions ve Cloud Firestore hizmetlerini kullanır. Firebase App Check, isteklerin uygulamadan geldiğini doğrulamak için uygulama ve cihaz doğrulama bilgilerini işler. Giriş güvenliği ve kötüye kullanımı önlemek için Google, IP adresi ve istemci bilgileri de işleyebilir. Ayrıntılar: <a href="https://firebase.google.com/support/privacy">Firebase gizlilik ve güvenlik bilgileri</a>.</p>
-</section>
-
-<section aria-labelledby="reklamlar">
-  <h2 id="reklamlar">Ödüllü reklamlar ve tercihleriniz</h2>
-  <p>Ödüllü reklamı izlemek isteğe bağlıdır. Google’ın gizlilik tercihleri hizmeti (UMP) reklam isteğine izin verdikten sonra Worldia, Google AdMob’dan kişiselleştirilmemiş bir reklam isteyebilir. Reklam, izleme düğmesine dokunmanızdan önce hazır edilmek üzere yüklenebilir.</p>
-  <p>Reklam sunumu, ölçüm ve sahtekârlığı önleme amacıyla Google; IP adresini (yaklaşık bölgeyi belirlemek için kullanılabilir), platform ve ayarlara bağlı olarak cihaz veya reklam tanımlayıcılarını, reklam etkileşimlerini ve teknik tanılama bilgilerini işleyebilir. Gizlilik seçenekleri sunulduğunda <strong>Profil → Gizlilik ve veriler → Reklam gizlilik tercihleri</strong> yolunu izleyebilirsiniz. <a href="https://policies.google.com/technologies/partner-sites">Google’ın uygulamalardan aldığı verileri nasıl kullandığı</a> hakkında bilgi edinebilirsiniz.</p>
-</section>
-
-<section aria-labelledby="saklama">
-  <h2 id="saklama">Verilerin saklanması ve silinmesi</h2>
-  <p>Çevrimiçi hesap ve düello geçmişi hesabınıza bağlı olarak saklanır; bir davetin süresinin dolması maç kaydını otomatik olarak silmez. Hesap silindiğinde giriş hesabınız, çevrimiçi profiliniz, arkadaşlıklarınız, maç kayıtlarınız, cevaplarınız ve düellolarla ilgili işlem kayıtlarınız kaldırılır. Rakiplerinizin sizi tanımlamayan toplam maç ve galibiyet sayıları kendi istatistiklerinde kalabilir.</p>
-  <p>Eski erişimlerin yeniden kullanılmasını ve kötüye kullanımı önlemek için kullanıcı kimliğine bağlı silme zamanı ve istek sınırı kayıtları tutulur. Bu kayıtlar adınızı, e-postanızı, cevaplarınızı veya puanınızı içermez; bunlar için sabit bir otomatik silme süresi tanımlanmamıştır. Sağlayıcıların güvenlik günlükleri ve yedekleri kendi saklama sürelerine tabidir.</p>
-  <p>Bilet teslim kayıtları, aynı satın almanın yeniden kullanılması hâlinde bunu saptamak için hesabınızı sildikten sonra da saklanır. Bu kayıtlar için sabit bir otomatik silme süresi tanımlanmamıştır.</p>
-  <p>Çevrimiçi hesabınızı silmek tek kişilik ilerlemenizi silmez. Uygulama verilerini cihazınızdan kaldırmak ise çevrimiçi hesabınızı silmez; e-postasız hesabınıza erişimi kaybedebilirsiniz. <a href="../delete-account/">Hesap silme adımları ve uygulama dışından başvuru</a>.</p>
-</section>
-
-<section aria-labelledby="iletisim">
-  <h2 id="iletisim">Bu site ve gizlilik başvuruları</h2>
-  <p>Bu site GitHub Pages üzerinden sunulur. GitHub, ziyaretçilerin IP adreslerini güvenlik amacıyla kaydeder. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages veri toplama bilgileri</a>.</p>
-  <p>Verilerinizle ilgili soru, erişim, düzeltme veya silme talepleri için SoftwareLuna’ya <a href="mailto:serdengecti.emre@gmail.com">serdengecti.emre@gmail.com</a> üzerinden ulaşabilirsiniz. Yanıt verebilmek ve gerekirse hesabın size ait olduğunu doğrulamak için gönderen adresinizi ve paylaştığınız bilgileri kullanırız. Lütfen şifre veya doğrulama kodu göndermeyin. Oyunla ilgili diğer sorular için <a href="../support/">Worldia destek sayfasını</a> ziyaret edebilirsiniz.</p>
-</section>
-</article><aside class="aside"><h2>Bu sayfada</h2><nav aria-label="Sayfa içeriği"><a href="#cihaz">Tek kişilik oyun ve cihazınızdaki kayıtlar</a><a href="#arkadaslar">Arkadaş hesabı ve düellolar</a><a href="#biletler">Bilet satın aldığınızda</a><a href="#firebase">Hizmet sağlayıcılar ve güvenlik</a><a href="#reklamlar">Ödüllü reklamlar ve tercihleriniz</a><a href="#saklama">Verilerin saklanması ve silinmesi</a><a href="#iletisim">Bu site ve gizlilik başvuruları</a></nav></aside></div></main>
-<footer class="foot"><div class="wrap"><p><a href="/">SoftwareLuna</a> · Worldia</p><nav aria-label="Alt menü"><a href="../support/">Destek</a><a href="../privacy/" aria-current="page">Gizlilik</a><a href="../delete-account/">Hesap silme</a></nav></div></footer></body></html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#062753">
+  <title>Worldia gizlilik politikası · SoftwareLuna</title>
+  <meta name="description" content="Worldia’da hangi bilgiler telefonunuzda kalır? Düello oynadığınızda, reklam izlediğinizde veya bilet aldığınızda hangi bilgiler paylaşılır?">
+  <link rel="canonical" href="https://softwareluna.github.io/worldia/privacy/">
+  <link rel="icon" type="image/png" href="../assets/worldia.png?v=17">
+  <link rel="stylesheet" href="../assets/guide.css">
+  <link rel="stylesheet" href="../assets/worldia.css?v=store">
+</head>
+<body class="worldia-site">
+<a class="skip" href="#icerik">İçeriğe geç</a>
+<header class="mast">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../assets/worldia.png?v=17" width="37" height="37" alt="">Worldia</a>
+    <nav aria-label="Ana menü">
+      <a href="../support/">Destek</a>
+      <a href="../privacy/" aria-current="page">Gizlilik</a>
+      <a href="../delete-account/">Hesap silme</a>
+    </nav>
+  </div>
+</header>
+<main id="icerik">
+  <header class="pagehead">
+    <div class="wrap">
+      <a class="crumb" href="../">Worldia’ya dön</a>
+      <h1>Worldia gizlilik politikası</h1>
+      <p class="intro">SoftwareLuna · <time datetime="2026-11-30">30 Kasım 2026</time></p>
+    </div>
+  </header>
+  <div class="wrap layout">
+    <article class="copy" aria-label="Worldia gizlilik politikası">
+      <section aria-labelledby="cihaz">
+        <h2 id="cihaz">Tek başınıza oynarken</h2>
+        <p>Worldia’nın tek kişilik bölümlerini hesap açmadan, internet bağlantısı olmadan oynayabilirsiniz. Hangi etaba geldiğiniz, yıldızlarınız, pasaport damgalarınız ve günlük seriniz cihazınızda saklanır. Gezgin adınız, avatarınız, tek kişilik başarımlarınız, aldığınız ödüller, biletleriniz ve jokerleriniz de burada tutulur. Arkadaş hesabınızı başka bir telefonda açtığınızda tek kişilik oyununuz eski telefonunuzda kalır.</p>
+        <p>Haritalar, bayraklar ve portreler oyunla birlikte gelir. Bunları göstermek ya da bir arkadaşınızı bulmak için rehberinize, konumunuza, kameranıza, fotoğraflarınıza veya mikrofonunuza erişim istemeyiz.</p>
+      </section>
+      <section aria-labelledby="arkadaslar">
+        <h2 id="arkadaslar">Arkadaş eklerken ve düello oynarken</h2>
+        <p>E-posta vermeden arkadaş hesabı açabilirsiniz. Firebase Authentication bu hesaba bir kullanıcı kimliği verir. Daha sonra e-posta ve şifre bağlarsanız giriş ve şifre sıfırlama işlemlerini yine bu hizmet yürütür. Diğer oyuncular e-posta adresinizi göremez.</p>
+        <p>Birinin sizi bulabilmesi için benzersiz kullanıcı adınızı, gezgin adınızı ve seçtiğiniz avatarı saklarız. Kullanıcı adınızı bilen biri size istek gönderebilir. Profiliniz, ilgili istek ve arkadaş listelerinde görünür.</p>
+        <p>Arkadaşlıkları, istekleri, düello davetlerini, maç saatlerini, cevapları ve puanları Firebase’de tutarız. İkiniz de maç sonucunu ve aranızdaki istatistikleri görebilirsiniz. Düello başarımlarınız için toplam maç ve galibiyet sayılarınızı, güncel ve en uzun galibiyet serilerinizi hesabınıza kaydederiz.</p>
+        <p>Son baktığınız düellolar, düello başarımlarınız ve bağlantı bekleyen cevaplar cihazınızda da kalabilir. Oyun haklarını saymak ve bağlantı kesildiğinde aynı işlem için iki kez bilet düşülmesini önlemek için istek ve işlem kaydı tutarız.</p>
+      </section>
+      <section aria-labelledby="biletler">
+        <h2 id="biletler">Bilet satın aldığınızda</h2>
+        <p>Bilet paketi almak isteğe bağlıdır. Ödemeyi iPhone’da App Store, Android’de Google Play işler. Kart bilgileriniz bize ulaşmaz. Worldia, biletlerinizi teslim etmek için mevcut Firebase hesabınızı kullanır. Hesabınız yoksa e-postasız bir hesap oluşturur.</p>
+        <p>Mağazaya, hesabınızı cihazınızdaki bilet cüzdanıyla eşleştiren bir kod göndeririz. Bu kodu Firebase kullanıcı kimliğiniz ve cüzdan kimliğinizden üretiriz. Ödemenin ardından Apple’ın imzalı işlem belgesini veya Google Play’in satın alma kodunu Firebase üzerinden doğrularız. Bilet bakiyeniz cihazınızdaki cüzdanda tutulur.</p>
+        <p>Aynı ödeme için iki kez bilet vermemek üzere Cloud Firestore’da bir teslim kaydı saklarız. Kayıtta işlem kimliğinden türetilen bir özet, hesap ve cüzdanı eşleştiren kod, mağazanın adı, aldığınız paket, bilet sayısı, onay zamanı ve işlemin gerçek bir ödeme olup olmadığı yer alır.</p>
+      </section>
+      <section aria-labelledby="firebase">
+        <h2 id="firebase">Hesap ve oyun güvenliği</h2>
+        <p>Hesapları ve çevrimiçi oyunları çalıştırmak için Google’ın Firebase Authentication, Cloud Functions ve Cloud Firestore hizmetlerini kullanırız. Bir isteğin Worldia’dan geldiğini kontrol etmek için Firebase App Check uygulama ve cihaz doğrulama bilgilerini işler. Google, girişleri korumak ve kötüye kullanımı önlemek amacıyla IP adresini ve bağlantıyı kuran yazılımla ilgili bilgileri de işleyebilir. <a href="https://firebase.google.com/support/privacy">Firebase’in gizlilik ve güvenlik açıklaması</a></p>
+      </section>
+      <section aria-labelledby="reklamlar">
+        <h2 id="reklamlar">Ödüllü reklamlar</h2>
+        <p>Ödüllü reklam izlemek sizin seçiminiz. Google’ın gizlilik tercihlerini yöneten hizmeti (UMP) izin verdiğinde Worldia, AdMob’dan kişiselleştirilmemiş bir reklam ister. İzlemeye karar verdiğinizde hazır olması için reklam önceden yüklenebilir.</p>
+        <p>Google, reklamı göstermek, gösterimleri ölçmek ve sahte trafiği önlemek için IP adresinizi, reklamla nasıl etkileştiğinizi ve teknik tanılama bilgilerini kullanabilir. IP adresinden yaklaşık konum çıkarılabilir. Cihazınıza ve ayarlarınıza göre cihaz veya reklam kimlikleri de kullanılabilir. <a href="https://policies.google.com/technologies/partner-sites">Google’ın uygulamalardan aldığı veriler</a></p>
+        <p>Bölgenizde bu seçenek sunuluyorsa <strong>Profil → Gizlilik ve veriler → Reklam gizlilik tercihleri</strong> bölümünden tercihinizi değiştirebilirsiniz.</p>
+      </section>
+      <section aria-labelledby="saklama">
+        <h2 id="saklama">Hesabınızı sildiğinizde</h2>
+        <p>Düello geçmişiniz çevrimiçi hesabınıza bağlıdır. Bir davetin süresi dolsa bile maç kaydı kalabilir. Hesabınızı sildiğinizde giriş hesabınızı, profilinizi, arkadaşlıklarınızı, maç kayıtlarınızı, cevaplarınızı ve düelloyla ilgili işlem kayıtlarınızı sileriz. Rakiplerinizin toplam maç veya galibiyet sayısı gibi sizi tanımlamayan istatistikleri kendi hesaplarında kalabilir.</p>
+        <p>Silinen hesaptan yeniden işlem yapılmasını ve kötüye kullanımı önlemek için kullanıcı kimliğine bağlı silme zamanını ve istek sınırı kayıtlarını saklarız. Bunlarda adınız, e-posta adresiniz, cevaplarınız veya puanınız bulunmaz. Bilet aldıysanız aynı ödemenin tekrar kullanılmasını önleyen teslim kaydı da kalır. Bu güvenlik ve bilet teslim kayıtlarını otomatik olarak silmek için belirlenmiş bir süre yoktur. Hizmet sağlayıcıların güvenlik günlükleri ve yedekleri kendi saklama sürelerine tabidir.</p>
+        <p>Arkadaş hesabınızı silseniz de tek kişilik ilerlemeniz cihazınızda kalır. Yalnızca uygulamayı kaldırırsanız çevrimiçi hesabınız açık kalır ve e-posta bağlamadıysanız o hesaba yeniden erişemeyebilirsiniz. <a href="../delete-account/">Hesap ve oyun verilerini silme adımları</a></p>
+      </section>
+      <section aria-labelledby="iletisim">
+        <h2 id="iletisim">Bu site ve iletişim</h2>
+        <p>Bu siteyi GitHub Pages’te yayımlıyoruz. GitHub, siteyi ziyaret edenlerin IP adresini güvenlik amacıyla kaydeder. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages’in veri toplama açıklaması</a></p>
+        <p>Verilerinizi görmek, düzelttirmek veya sildirmek isterseniz bize <a href="mailto:serdengecti.emre@gmail.com">serdengecti.emre@gmail.com</a> adresinden yazabilirsiniz. Sorularınızı da aynı adresten yanıtlarız. E-posta adresinizi ve paylaştığınız bilgileri size cevap vermek ve gerektiğinde hesabın size ait olduğunu doğrulamak için kullanırız. Şifrenizi veya doğrulama kodunuzu göndermeyin.</p>
+        <p>Oyunla ilgili bir konuda yardıma ihtiyacınız varsa <a href="../support/">Worldia desteğine</a> ulaşabilirsiniz.</p>
+      </section>
+    </article>
+    <aside class="aside">
+      <h2>Bu sayfada</h2>
+      <nav aria-label="Sayfa içeriği">
+        <a href="#cihaz">Tek kişilik oyun</a>
+        <a href="#arkadaslar">Arkadaşlar ve düellolar</a>
+        <a href="#biletler">Bilet alımları</a>
+        <a href="#firebase">Hesap ve oyun güvenliği</a>
+        <a href="#reklamlar">Ödüllü reklamlar</a>
+        <a href="#saklama">Hesabı silince</a>
+        <a href="#iletisim">Bu site ve iletişim</a>
+      </nav>
+    </aside>
+  </div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p><a href="/">SoftwareLuna</a> · Worldia</p>
+    <nav aria-label="Alt menü">
+      <a href="https://apps.apple.com/tr/app/worldia/id6799645926">App Store</a>
+      <a href="../support/">Destek</a>
+      <a href="../privacy/" aria-current="page">Gizlilik</a>
+      <a href="../delete-account/">Hesap silme</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
